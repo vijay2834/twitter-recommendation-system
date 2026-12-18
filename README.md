@@ -1,4 +1,4 @@
-# 🐦 Twitter User Recommendation System
+# Twitter User Recommendation System
 
 A **Java microservice** that recommends whom a Twitter user should interact with, ranked by interaction strength, shared niche interests and keyword relevance. It is backed by a **Spark ETL** over raw tweet JSON, served from **MySQL**, and deployed with **Docker, Helm and Kubernetes** (autoscaling, probes, disruption budgets).
 
